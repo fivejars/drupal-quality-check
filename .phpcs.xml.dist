@@ -16,6 +16,8 @@
   <rule ref="Generic.PHP.RequireStrictTypes" />
   <rule ref="PHPCompatibility">
     <exclude name="PHPCompatibility.Extensions.RemovedExtensions.ypRemoved"/>
+    <!-- False positive on PHP 8.4 property hooks; phpcbf then corrupts them. -->
+    <exclude name="PHPCompatibility.Syntax.RemovedCurlyBraceArrayAccess"/>
   </rule>
   <file>./web/modules/custom</file>
   <arg name="extensions" value="php,module,inc,install,test,profile,theme,css,info,txt,md,yml"/>
